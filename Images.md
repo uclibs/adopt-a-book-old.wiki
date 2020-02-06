@@ -10,5 +10,5 @@
 1. Download each image locally
 1. Batch process Images
 1.   Photoshop or other image editor to reduce each image 50%
-1. Save to development server in folder
+1. Save to development server folder (current names "covers_thumb{
 
